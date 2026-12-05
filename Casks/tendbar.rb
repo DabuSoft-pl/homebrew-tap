@@ -1,6 +1,6 @@
 cask "tendbar" do
-  version "1.3.1"
-  sha256 "c3101e8db4befa8caa713a83c7ffd08bcd7fea35d7ee06891f293d31e9c01c27"
+  version "1.3.2"
+  sha256 "229b6a3699d23ce439133ec2d9e1031bb8c6bd0ee0d04bf9e3329037f6c18812"
 
   url "https://github.com/DabuSoft-pl/tendbar/releases/download/v#{version}/Tendbar-#{version}.dmg"
   name "Tendbar"
