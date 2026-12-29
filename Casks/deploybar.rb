@@ -1,6 +1,6 @@
 cask "deploybar" do
-  version "0.1.1"
-  sha256 "2becbd8442d7bfb6de0a5776d575946b92bf3d5c5d5a850af0f9ee67bbe543a5"
+  version "0.1.2"
+  sha256 "e004bcf72d43a202110da4bd574c6ac65b340bd361fa20d8f22f2225cd2bd8cb"
 
   url "https://github.com/DabuSoft-pl/deploybar/releases/download/v#{version}/Deploybar-#{version}.dmg"
   name "Deploybar"
