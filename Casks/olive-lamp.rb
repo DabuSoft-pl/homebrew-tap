@@ -12,6 +12,8 @@ cask "olive-lamp" do
     strategy :github_latest
   end
 
+  deprecate! date: "2026-12-29", because: :discontinued
+
   auto_updates true
   depends_on macos: :tahoe
 
