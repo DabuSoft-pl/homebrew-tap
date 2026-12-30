@@ -3,7 +3,7 @@
 ```bash
 brew tap dabusoft-pl/tap
 brew trust dabusoft-pl/tap   # Homebrew 7 asks before loading casks from other taps
-brew install --cask deploybar
+brew install --cask olive-lamp
 ```
 
 | Cask | App |
